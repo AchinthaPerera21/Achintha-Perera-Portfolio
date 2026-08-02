@@ -372,7 +372,7 @@ function App() {
               </a>
             </div>
             <div className="hero-actions">
-              <a className="btn btn-primary" href="/CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
+              <a className="btn btn-primary" href="./CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
                 Download CV
               </a>
               <a className="btn btn-secondary" href="https://github.com/AchinthaPerera21" target="_blank" rel="noreferrer">
@@ -385,7 +385,7 @@ function App() {
           </div>
           <div className="hero-visual">
             <div className="frame">
-              <img src="/Profile_Photo.jpg" alt="Achintha Perera" />
+              <img src="./Profile_Photo.jpg" alt="Achintha Perera" />
             </div>
           </div>
         </section>
@@ -646,7 +646,7 @@ function App() {
             <a className="btn btn-primary" href="mailto:achinthaperera02@gmail.com">
               <Icon name="mail" /> Send Email
             </a>
-            <a className="btn btn-ghost" href="/CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
+            <a className="btn btn-ghost" href="./CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
               Download CV
             </a>
           </div>
@@ -665,7 +665,7 @@ function App() {
           <a href="https://www.linkedin.com/in/achintha-perera-dev" target="_blank" rel="noreferrer">
             <Icon name="linkedin" /> LinkedIn
           </a>
-          <a href="/CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
+          <a href="./CV%20-%20Achintha%20Perera.pdf" download="CV - Achintha Perera.pdf" target="_blank" rel="noreferrer">
             CV
           </a>
         </div>
